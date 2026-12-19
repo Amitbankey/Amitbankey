@@ -1,115 +1,133 @@
-<h1 align="center">Hi 👋, I'm Amit Bankey</h1>
-<h3 align="center">Aspiring AI & Data Engineer | VIT Bhopal University | Placement-Focused Fresher</h3>
+# Hi 👋, I'm Amit Bankey
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Data+Engineering+Foundations;Machine+Learning+%7C+Deep+Learning+%7C+LLMs;DSA+%7C+System+Design+%7C+SQL;Building+real-world%2C+interview-ready+projects" alt="Typing SVG" />
-</p>
+### Aspiring Data Analyst | Business Intelligence | VIT Bhopal University
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&center=true&vCenter=true&width=700&lines=Data+Analytics+%26+Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL;Power+BI+%7C+Excel+%7C+Tableau;Turning+Data+Into+Actionable+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=2000\&pause=1000\&center=true\&vCenter=true\&width=700\&lines=Data+Analytics+%26+Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL;Power+BI+%7C+Excel+%7C+Tableau;Turning+Data+Into+Actionable+Insights)" alt="Typing SVG" />
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 3rd-year engineering student at **VIT Bhopal University**, preparing for **product-based company roles**.  
-🚀 Focused on building a **strong foundation in AI, Data Analysis, and System Fundamentals** with a clear placement strategy.  
-🧠 I believe in **structured learning, consistency, and hands-on projects** over certificates.
+🎓 Computer Science Engineering student at **VIT Bhopal University (2023–2027)**.
+💼 Former **Data Analyst Intern at Veloitix**, working on data analysis, reporting, and process automation.
+📊 Passionate about transforming raw datasets into meaningful insights and supporting data-driven business decisions.
 
-I am actively strengthening my skills in **Machine Learning, Deep Learning, LLMs, SQL, DSA, and ML System Design**, while maintaining daily problem-solving practice and project refinement. My goal is to transition smoothly from **fundamentals → projects → interviews**.
+I work with **Python, SQL, PostgreSQL, Pandas, Excel, and Power BI**, focusing on data cleaning, exploratory data analysis, customer segmentation, financial analytics, and dashboard development.
+
+Currently strengthening my analytical problem-solving, SQL expertise, and business intelligence skills while building practical projects using real-world datasets.
 
 ---
 
-## 🧩 What Differentiates Me as a Fresher
+## 🧩 What Differentiates Me
 
-- ✅ Strong focus on **problem-solving (DSA + LeetCode)**
-- ✅ Projects designed like **real-world systems**, not just notebooks
-- ✅ Emphasis on **clean code, documentation, and reproducibility**
-- ✅ Interview-oriented learning with continuous revision
-- ✅ Clear understanding of **why and how** models work
+- ✅ Hands-on experience working with real-world business datasets.
+- ✅ Strong focus on SQL-based analysis and data-driven problem-solving.
+- ✅ Experience building interactive dashboards and business reports.
+- ✅ Understanding of customer behaviour, churn, financial and supply chain analytics.
+- ✅ Focus on translating complex data into actionable business insights.
+- ✅ Emphasis on clean code, structured analysis, and meaningful documentation.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 🔹 Programming & Core CS
-- **Python (Advanced)** – OOPs, clean code, optimization  
-- **C++** – DSA & problem solving  
-- **SQL** – joins, subqueries, window functions, optimization  
-- **Git & GitHub** – version control, project documentation  
+### 🔹 Programming & Databases
 
-### 🔹 Data Analysis & ML
-- NumPy, Pandas, Matplotlib  
-- Scikit-learn  
-- Feature engineering, EDA, model evaluation  
+- **Python** – Data analysis, scripting, and data manipulation.
+- **SQL** – Joins, CTEs, window functions, and query optimization.
+- **PostgreSQL & MySQL** – Relational database management.
+- **Git & GitHub** – Version control and project documentation.
 
-### 🔹 Machine Learning & Deep Learning
-- Supervised & Unsupervised ML  
-- Neural Networks (ANN, CNN, RNN, LSTM)  
-- TensorFlow / Keras, PyTorch (working knowledge)  
+### 🔹 Data Analysis
 
-### 🔹 NLP & Generative AI
-- Text preprocessing, TF-IDF, embeddings  
-- Transformers & Attention  
-- HuggingFace, LangChain, RAG pipelines  
+- Pandas, NumPy
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Customer Segmentation
+- Cohort Analysis
 
-### 🔹 MLOps & Deployment (Foundational)
-- Docker (basics)  
-- MLflow  
-- CI/CD concepts  
-- AWS fundamentals (EC2, S3, IAM)  
+### 🔹 Data Visualization & Business Intelligence
+
+- **Power BI** – Interactive dashboards, KPI tracking, and reporting.
+- **Tableau** – Data visualization and analytical reporting.
+- **Microsoft Excel** – Pivot Tables, XLOOKUP, and data analysis.
+- Business Reporting and Data Storytelling.
+
+---
+
+## 💼 Professional Experience
+
+**Data Analyst Intern – Veloitix**
+*April 2026 – June 2026 | Remote*
+
+- Analysed student lifecycle and academic KPIs across 10,000+ records using Shikshartha ERP.
+- Automated SQL and Excel reconciliation checks across 5+ core tables, saving 6–8 hours weekly.
+- Flagged 150+ missing or duplicate entries monthly and reduced ad-hoc query turnaround by 35%.
 
 ---
 
 ## 🚀 Projects (Selected)
 
-### 🔹 LLM-based Resume Screening System
-- Built a **RAG-based pipeline** using embeddings and vector search  
-- Automated resume shortlisting with explainable outputs  
+### 🔹 E-Commerce Supply Chain Intelligence
 
-### 🔹 End-to-End ML Pipeline
-- Data ingestion → preprocessing → model training → evaluation  
-- Versioned experiments with deployment-ready structure  
+- Analysed 99K+ Olist orders across 8 PostgreSQL tables using joins, CTEs, and window functions.
+- Built Power BI dashboards to track revenue, delivery performance, and customer review trends.
+- Identified regional delivery bottlenecks and patterns between late deliveries and negative customer reviews.
 
-### 🔹 NLP Text Classification Model
-- Feature engineering using TF-IDF & embeddings  
-- Evaluated using precision, recall, ROC-AUC  
+### 🔹 Customer Churn & Retention Analytics
 
-> 📌 Each project includes clean code, README, and clear problem statements.
+- Analysed 7K+ subscription customer records using Python and PostgreSQL.
+- Applied cohort analysis and SQL window functions to identify churn drivers and high-risk customer segments.
+- Developed a Power BI retention dashboard tracking churn rate, Customer Lifetime Value (CLV), and Monthly Recurring Revenue (MRR) at risk.
+
+### 🔹 Financial Intelligence & Vendor Risk Analytics
+
+- Audited 50K+ accounts payable invoices using Python and PostgreSQL.
+- Automated duplicate-invoice and anomaly checks, flagging approximately $45K+ in potential overbilling for review.
+- Built an executive Power BI dashboard tracking Days Payable Outstanding (DPO), aging balances, and vendor risk.
+
+> 📌 Focused on practical business problems, structured analysis, and measurable insights.
 
 ---
 
 ## 🧠 Interview Preparation Focus
 
-- **DSA**: Arrays, Strings, Trees, Graphs, DP, Sliding Window  
-- **LeetCode**: Daily practice (medium-focused)  
-- **System Design**: OOP, scalability basics, ML system design  
-- **ML Interviews**: bias–variance tradeoff, metrics, model decisions  
+- **SQL:** Joins, CTEs, Subqueries, Window Functions, Query Optimization.
+- **Python:** Data Structures, OOP, Pandas, NumPy, and Problem Solving.
+- **Data Analytics:** EDA, Data Cleaning, Statistical Analysis, and Feature Understanding.
+- **Business Intelligence:** Power BI, KPI Development, Dashboard Design, and Data Storytelling.
+- **Core CS:** DSA, DBMS, OOPs, and Computer Science Fundamentals.
+- **Case Studies:** Business problem-solving and analytical thinking.
 
-🎯 Target: **Industry-ready problem-solving and design thinking**
+🎯 Target: Building strong analytical foundations and becoming industry-ready for Data Analyst and Business Intelligence roles.
 
 ---
 
 ## 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amitbankey&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amitbankey&theme=tokyonight&hide_border=true&background=00000000" />
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=amitbankey&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000](https://github-readme-stats.vercel.app/api?username=amitbankey\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=00000000)" />   \<br/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=amitbankey&theme=tokyonight&hide_border=true&background=00000000](https://github-readme-streak-stats.herokuapp.com/?user=amitbankey\&theme=tokyonight\&hide_border=true\&background=00000000)" /> \</p>
 
 ---
 
 ## 📫 Connect With Me
 
-- 💼 **LinkedIn**: https://www.linkedin.com/in/amitbankey  
-- 📧 **Email**: amitbankey2000@gmail.com  
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/amitbankey](https://www.linkedin.com/in/amitbankey)
+- 📧 **Email:** [amitbankey2000@gmail.com](mailto\:amitbankey2000@gmail.com)
+- 💻 **GitHub:** [https://github.com/amitbankey](https://github.com/amitbankey)
 
 ---
 
 ## 🧠 Currently Working On
 
-- Advanced ML & DL concepts with hands-on projects  
-- LLM-based applications and ML system design  
-- Strengthening DSA and SQL for interviews  
+- Advanced SQL and Python for analytical problem-solving.
+- Building business intelligence dashboards using Power BI.
+- Exploring customer analytics, financial intelligence, and supply chain insights.
+- Strengthening DSA and technical interview fundamentals.
+- Developing end-to-end data analytics projects using real-world datasets.
 
 ---
 
-> *Focused on fundamentals today to deliver impact tomorrow.*
+> *Turning data into insights, and insights into impact.*
